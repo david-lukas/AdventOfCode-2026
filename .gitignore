@@ -18,3 +18,4 @@ TestResults/
 # NuGet packages
 *.nupkg
 **/packages/*
+input.txt

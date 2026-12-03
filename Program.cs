@@ -1,5 +1,6 @@
 if (args[0].Length > 0) {
-    Day2.Part2(args);
+    //Day3.Part1(args);
+    Day3.Part2(args);
 }
 else
 {
